@@ -1,0 +1,11 @@
+_site/
+.post-template
+
+mock/
+images_ignore/
+node_modules/
+dist/
+*/.pnp/
+
+# Sourcemaps
+*.map
